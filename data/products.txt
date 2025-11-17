@@ -1,0 +1,8 @@
+P-100|Espresso|Hot Drinks|3.50|40|BEVERAGE
+P-101|Latte|Hot Drinks|4.25|35|BEVERAGE
+P-102|Iced Americano|Cold Drinks|4.00|30|BEVERAGE
+P-103|Caramel Frappé|Cold Drinks|5.25|25|BEVERAGE
+P-200|Blueberry Muffin|Pastries|2.95|20|FOOD
+P-201|Chocolate Croissant|Pastries|3.25|18|FOOD
+P-202|Ham & Cheese Sandwich|Snacks|5.75|15|FOOD
+P-203|Bagel with Cream Cheese|Snacks|3.10|22|FOOD
